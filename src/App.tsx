@@ -1,14 +1,15 @@
 
 import './App.css'
+import Animal from './Animal'
 
 function App() {
 
 
   return (
     <div>
-      Olá mundo
+      <Animal/>
     </div>
-  )
+  );
 }
 
-export default App
+export default App;
