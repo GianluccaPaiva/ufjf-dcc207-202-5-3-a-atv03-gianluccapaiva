@@ -1,0 +1,30 @@
+.exibicao {
+    color: green;
+    display: grid;
+    grid-template-areas:
+        "cercado cercado"
+        "inicio fim"
+        "animais animais";
+    gap: 0.1em;
+
+    .animais {
+        display: grid;
+        grid-area: animais;
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    }
+}
+
+.inicio {
+    grid-area: inicio;
+    background-color: lightgreen;
+}
+
+.fim {
+    grid-area: fim;
+    background-color: lightcoral;
+}
+
+.cercado {
+    grid-area: cercado;
+    background-color: brown;
+}
